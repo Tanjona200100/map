@@ -97,10 +97,10 @@ line-height: 1.2;
 }
 .stat-section {
 width: 368px;
-height: 218px;
 display: flex;
 flex-wrap: wrap;
 gap: 8px;
+margin-bottom: 15px;
 }
 
 .stat-box {
@@ -123,10 +123,11 @@ text-align: center;
 .stat-box h5{
   font-weight: bold;
   font-size: 32px;
+  margin: 5px 0;
 }
 .stat-box p{
   font-size: 10px;
-  padding-top: -10px;
+  margin: 0;
 }
 .section-title {
   font-size: 20px;
@@ -166,7 +167,10 @@ font-size: 12px;
 td, th {
 padding: 0 30px; 
 }
-.btn-custom {
+.btn-custom ,
+.btn-view-commune,
+.btn-view-fokontany,
+.btn-view-district{
 text-align: center;
 width: 106px;
 height: 24px;
@@ -179,7 +183,10 @@ margin-top: 10px;
 cursor: pointer;
 padding: 2px;
 }
-.btn-custom i{
+.btn-custom ,
+.btn-view-commune,
+.btn-view-fokontany,
+.btn-view-district i{
 color: #1AB999;
 padding-right: 2px;
 }
@@ -189,6 +196,7 @@ background-color: #eaeff5;
 overflow: hidden;
 }
 .panel-content {
+  width: 400px !important;
 display: none;
 height: 100%;
 }
@@ -240,7 +248,7 @@ border: none;
 
 .panel-content {
   display: none;
-  padding: 20px;
+  padding: 10px;
 }
 
 .panel-content.active {
@@ -278,29 +286,6 @@ border: none;
   gap: 10px;
 }
 
-.btn-view-district, .btn-view-communes {
-  flex: 1;
-  padding: 5px 10px;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-}
-
-.btn-view-district {
-  background: #4a89dc;
-  color: white;
-  border: none;
-}
-
-.btn-view-communes {
-  background: #37bc9b;
-  color: white;
-  border: none;
-}
 
 /* Styles pour les cartes de commune */
 .commune-card {
@@ -332,31 +317,6 @@ border: none;
   display: flex;
   gap: 10px;
 }
-
-.btn-view-commune, .btn-view-fokontany {
-  flex: 1;
-  padding: 5px 10px;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-}
-
-.btn-view-commune {
-  background: #4a89dc;
-  color: white;
-  border: none;
-}
-
-.btn-view-fokontany {
-  background: #8cc152;
-  color: white;
-  border: none;
-}
-
 /* Styles pour les cartes de fokontany */
 .fokontany-card {
   background: white;
@@ -383,20 +343,7 @@ border: none;
   text-align: left;
 }
 
-.btn-view-fokontany {
-  width: 100%;
-  background: #8cc152;
-  color: white;
-  border: none;
-  padding: 5px 10px;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-}
+
 
 .btn-back {
   background: #f5f5f5;
@@ -423,30 +370,6 @@ border: none;
   border: 1px solid #ccc;
 }
 
-.btn-custom {
-  margin-top: 10px;
-  width: 100%;
-  padding: 8px;
-  border-radius: 4px;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-}
-
-#view-districts-btn {
-  background: #4a89dc;
-  color: white;
-  border: none;
-}
-
-#view-on-map-btn {
-  background: #8cc152;
-  color: white;
-  border: none;
-}
-
 .region-badge {
   font-weight: bold;
   font-size: 14px;
@@ -462,4 +385,11 @@ border: none;
     opacity: 0.5;
     cursor: not-allowed;
     pointer-events: none;
+}
+.stat-section-district{
+width: 368px;
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+margin-bottom: 15px;
 }

@@ -1,6 +1,6 @@
 <!-- Sidebar -->
- <div class="sidebar">
-      <%= image_tag 'logo.png', alt: 'Votre Logo', width: '70', height: '70'%>  
+<div class="sidebar">
+  <%= image_tag 'logo.png', alt: 'Votre Logo', width: '70', height: '70'%>  
 
   <div class="sidebar-item active">
     <i class="bi bi-map sidebar-icon active" data-target="panel1" title="Carte"></i>
@@ -22,6 +22,7 @@
     <p>Quitter</p>
   </div>
 </div>
+
 <!-- Main Panel -->
 <div class="main-panel">
   <div class="main-scroll">
@@ -97,7 +98,6 @@
         </table>
         <div class="region-meta"><span class="text-end"></span></div>
         <button class="btn-custom" id="view-districts-btn"><i class="bi bi-eye"></i>Voir les districts</button>
-        <button class="btn-custom" id="view-on-map-btn"><i class="bi bi-map"></i>Voir sur la carte</button>
       </div>
     </div>
 
@@ -106,6 +106,57 @@
       <div class="d-flex justify-content-between align-items-center mb-3">
         <h4 class="section-title-head" id="districts-region-name">Districts de Menabe</h4>
         <button class="btn-back" id="back-to-region-btn"><i class="bi bi-arrow-left"></i> Retour</button>
+      </div>
+
+       <div class="stat-section">
+        <div class="stat-box">
+          <i class="bi bi-person sidebar-icon fs-5"></i>
+          <div class="text-muted">Population</div>
+          <h5 id="district-area">0</h5>
+          <p>habitant</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-arrows-angle-expand sidebar-icon fs-5"></i>
+          <div class="text-muted">Superficie</div>
+          <h5 id="district-farmers">0</h5>
+          <p>km²</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-person-check sidebar-icon fs-5"></i>
+          <div class="text-muted">Producteur recensees</div>
+          <h5 id="district-rice">0</h5>
+          <p>personne</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-geo-alt sidebar-icon fs-5"></i>
+          <div class="text-muted">Parcelle recensees</div>
+          <h5 id="district-production">0</h5>
+          <p>unite</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-diamond sidebar-icon fs-5"></i>
+          <div class="text-muted">Surface recensees</div>
+          <h5 id="district-yield">0</h5>
+          <p>hectares</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-border-all sidebar-icon fs-5"></i>
+          <div class="text-muted">Semences distrubues</div>
+          <h5 id="district-households">0</h5>
+          <p>tones</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-thermometer sidebar-icon fs-5"></i>
+          <div class="text-muted">Fertilisant distrubue</div>
+          <h5 id="district-yield">0</h5>
+          <p>tones</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-person sidebar-icon fs-5"></i>
+          <div class="text-muted">Administration</div>
+          <h5 id="district-households">name</h5>
+          <p>Gouverneur</p>
+        </div>
       </div>
       
       <div class="districts-container" id="districts-list">
@@ -119,7 +170,56 @@
         <h4 class="section-title-head" id="communes-district-name">Communes de Belo sur Tsiribihina</h4>
         <button class="btn-back" id="back-to-districts-btn"><i class="bi bi-arrow-left"></i> Retour</button>
       </div>
-      
+       <div class="stat-section">
+        <div class="stat-box">
+          <i class="bi bi-person sidebar-icon fs-5"></i>
+          <div class="text-muted">Population</div>
+          <h5 id="district-area">0</h5>
+          <p>habitant</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-arrows-angle-expand sidebar-icon fs-5"></i>
+          <div class="text-muted">Superficie</div>
+          <h5 id="district-farmers">0</h5>
+          <p>km²</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-person-check sidebar-icon fs-5"></i>
+          <div class="text-muted">Producteur recensees</div>
+          <h5 id="district-rice">0</h5>
+          <p>personne</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-geo-alt sidebar-icon fs-5"></i>
+          <div class="text-muted">Parcelle recensees</div>
+          <h5 id="district-production">0</h5>
+          <p>unite</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-diamond sidebar-icon fs-5"></i>
+          <div class="text-muted">Surface recensees</div>
+          <h5 id="district-yield">0</h5>
+          <p>hectares</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-border-all sidebar-icon fs-5"></i>
+          <div class="text-muted">Semences distrubues</div>
+          <h5 id="district-households">0</h5>
+          <p>tones</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-thermometer sidebar-icon fs-5"></i>
+          <div class="text-muted">Fertilisant distrubue</div>
+          <h5 id="district-yield">0</h5>
+          <p>tones</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-person sidebar-icon fs-5"></i>
+          <div class="text-muted">Administration</div>
+          <h5 id="district-households">name</h5>
+          <p>Gouverneur</p>
+        </div>
+      </div>
       <div class="communes-container" id="communes-list">
         <!-- Les communes seront ajoutées dynamiquement ici -->
       </div>
@@ -132,6 +232,57 @@
         <button class="btn-back" id="back-to-communes-btn"><i class="bi bi-arrow-left"></i> Retour</button>
       </div>
       
+       <div class="stat-section">
+        <div class="stat-box">
+          <i class="bi bi-person sidebar-icon fs-5"></i>
+          <div class="text-muted">Population</div>
+          <h5 id="district-area">0</h5>
+          <p>habitant</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-arrows-angle-expand sidebar-icon fs-5"></i>
+          <div class="text-muted">Superficie</div>
+          <h5 id="district-farmers">0</h5>
+          <p>km²</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-person-check sidebar-icon fs-5"></i>
+          <div class="text-muted">Producteur recensees</div>
+          <h5 id="district-rice">0</h5>
+          <p>personne</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-geo-alt sidebar-icon fs-5"></i>
+          <div class="text-muted">Parcelle recensees</div>
+          <h5 id="district-production">0</h5>
+          <p>unite</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-diamond sidebar-icon fs-5"></i>
+          <div class="text-muted">Surface recensees</div>
+          <h5 id="district-yield">0</h5>
+          <p>hectares</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-border-all sidebar-icon fs-5"></i>
+          <div class="text-muted">Semences distrubues</div>
+          <h5 id="district-households">0</h5>
+          <p>tones</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-thermometer sidebar-icon fs-5"></i>
+          <div class="text-muted">Fertilisant distrubue</div>
+          <h5 id="district-yield">0</h5>
+          <p>tones</p>
+        </div>
+        <div class="stat-box">
+          <i class="bi bi-person sidebar-icon fs-5"></i>
+          <div class="text-muted">Administration</div>
+          <h5 id="district-households">name</h5>
+          <p>Gouverneur</p>
+        </div>
+      </div>
+
       <div class="fokontany-container" id="fokontany-list">
         <!-- Les fokontany seront ajoutés dynamiquement ici -->
       </div>
@@ -147,7 +298,6 @@
 <!-- Leaflet.js -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-
 <script>
   // Données complètes avec tous les districts, communes et fokontany de Menabe
   const regionsData = {
@@ -982,6 +1132,7 @@
     }
   };
 
+
   // Variables globales
   let map;
   let geoJsonLayer;
@@ -1010,12 +1161,8 @@
 
     // Charger les données GeoJSON
     loadGeoJsonData();
-
-    // Ajouter des marqueurs de démonstration
-    addDemoMarkers();
   }
 
-  // Fonction pour charger les données GeoJSON
   function loadGeoJsonData() {
     fetch('<%= geojson_data_path %>')  // Call your Rails endpoint
       .then(response => response.json())
@@ -1110,10 +1257,7 @@
       if (currentRegion) {
         showDistrictsPanel(currentRegion);
       }
-    });
 
-    // Bouton "Voir sur la carte"
-    document.getElementById('view-on-map-btn').addEventListener('click', function() {
       if (currentRegion && regionPolygons[currentRegion]) {
         map.fitBounds(regionPolygons[currentRegion].getBounds());
         highlightRegionOnMap(currentRegion);
@@ -1198,11 +1342,11 @@
         const districtElement = document.createElement('div');
         districtElement.className = 'district-card';
         districtElement.innerHTML = `
-            <div class="district-header">
-                <h5>${district.name}</h5>
-                <span class="badge bg-light text-dark">${district.population} habitants</span>
-            </div>
-            <table class="district-table">
+        <div class="district-header">
+          <h5>${district.name}</h5>
+            <span class="badge bg-light text-dark">${district.population} habitants</span>
+        </div>
+        <table class="district-table">
           <tr>
             <td>Producteurs :</td>
             <th>${district.producers}</th>
@@ -1230,11 +1374,6 @@
                         ${!isSelectableDistrict ? 'disabled' : ''}>
                     <i class="bi bi-map"></i> Voir sur carte
                 </button>
-                <button class="btn-view-communes ${!isSelectableDistrict ? 'disabled' : ''}" 
-                        data-district="${district.name}"
-                        ${!isSelectableDistrict ? 'disabled' : ''}>
-                    <i class="bi bi-list-ul"></i> Voir communes
-                </button>
             </div>
         `;
         districtsList.appendChild(districtElement);
@@ -1249,18 +1388,13 @@
             const districtName = this.getAttribute('data-district');
             currentDistrict = districtName;
             focusOnDistrict(regionId, districtName);
-        });
-    });
-
-    document.querySelectorAll('.btn-view-communes:not(.disabled)').forEach(btn => {
-        btn.addEventListener('click', function() {
-            const districtName = this.getAttribute('data-district');
             showCommunesPanel(regionId, districtName);
         });
     });
-}
 
-function showCommunesPanel(regionId, districtName) {
+  }
+
+  function showCommunesPanel(regionId, districtName) {
     const region = regionsData[regionId];
     if (!region || !region.districts) return;
 
@@ -1312,11 +1446,6 @@ function showCommunesPanel(regionId, districtName) {
                         ${!isSelectableCommune ? 'disabled' : ''}>
                     <i class="bi bi-map"></i> Voir sur carte
                 </button>
-                <button class="btn-view-fokontany ${!isSelectableCommune ? 'disabled' : ''}" 
-                        data-commune="${commune.name}"
-                        ${!isSelectableCommune ? 'disabled' : ''}>
-                    <i class="bi bi-list-ul"></i> Voir fokontany
-                </button>
             </div>
         `;
         communesList.appendChild(communeElement);
@@ -1331,18 +1460,12 @@ function showCommunesPanel(regionId, districtName) {
             const communeName = this.getAttribute('data-commune');
             currentCommune = communeName;
             focusOnCommune(regionId, districtName, communeName);
-        });
-    });
-
-    document.querySelectorAll('.btn-view-fokontany:not(.disabled)').forEach(btn => {
-        btn.addEventListener('click', function() {
-            const communeName = this.getAttribute('data-commune');
             showFokontanyPanel(regionId, districtName, communeName);
         });
     });
-}
+  }
 
-function showFokontanyPanel(regionId, districtName, communeName) {
+  function showFokontanyPanel(regionId, districtName, communeName) {
     const region = regionsData[regionId];
     if (!region || !region.districts) return;
 
@@ -1412,7 +1535,8 @@ function showFokontanyPanel(regionId, districtName, communeName) {
             focusOnFokontany(regionId, districtName, communeName, fokontanyName);
         });
     });
-}
+  }
+
   function showRegionPanel() {
     switchPanel('region-panel');
   }
@@ -1425,67 +1549,6 @@ function showFokontanyPanel(regionId, districtName, communeName) {
     
     // Afficher le panel demandé
     document.getElementById(panelId).classList.add('active');
-  }
-
-  function addDemoMarkers() {
-    // Coordonnées approximatives pour tous les districts, communes et fokontany de Menabe
-    const demoCoords = {
-      // Districts
-      "BELO SUR TSIRIBIHINA": [-19.7, 44.55],
-      "MAHABO": [-19.85, 44.65],
-      "MORONDAVA": [-20.28, 44.28],
-      "MIANDRIVAZO": [-19.52, 45.45],
-      "MANJA": [-21.43, 44.32],
-      
-      // Communes de Belo sur Tsiribihina
-      "Belo sur Tsiribihina Ville": [-19.7, 44.55],
-      "Ankirijibe": [-19.65, 44.6],
-      "Bemanonga": [-19.75, 44.5],
-      "Masoarivo": [-19.8, 44.58],
-      
-      // Fokontany de Belo sur Tsiribihina Ville
-      "Ambalakida": [-19.72, 44.56],
-      "Ankilibe": [-19.71, 44.54],
-      "Tsaramandroso": [-19.69, 44.57],
-      "Anosimena": [-19.7, 44.53],
-      
-      // Communes de Mahabo
-      "Mahabo Ville": [-19.85, 44.65],
-      "Beroboka": [-19.9, 44.6],
-      "Betsipolitra": [-19.88, 44.7],
-      
-      // Communes de Morondava
-      "Morondava Ville": [-20.28, 44.28],
-      "Belo sur Mer": [-20.25, 44.25],
-      "Nosy Kely": [-20.3, 44.3],
-      
-      // Communes de Miandrivazo
-      "Miandrivazo Ville": [-19.52, 45.45],
-      "Ankavandra": [-18.85, 45.35],
-      "Antanimbary": [-19.6, 45.5],
-      "Mandabe": [-19.45, 45.4],
-      
-      // Communes de Manja
-      "Manja Ville": [-21.43, 44.32],
-      "Ambalanjanakomby": [-21.5, 44.35],
-      "Ankotrofotsy": [-21.4, 44.4],
-      "Antanimena": [-21.45, 44.3]
-    };
-
-    // Ajouter des marqueurs pour chaque emplacement
-    for (const location in demoCoords) {
-      const marker = L.marker(demoCoords[location], {
-        icon: L.divIcon({
-          className: 'location-marker',
-          html: `<div class="marker-label">${location}</div>`,
-          iconSize: [100, 30]
-        })
-      }).addTo(map);
-      
-      marker.on('click', function() {
-        showLocationDetails(location);
-      });
-    }
   }
 
   function focusOnRegion(regionId) {
@@ -1514,33 +1577,10 @@ function showFokontanyPanel(regionId, districtName, communeName) {
   function focusOnCommune(regionId, districtName, communeName) {
     // Centrer sur la commune
     const communeCoords = {
-      // Communes de Belo sur Tsiribihina
       "Belo sur Tsiribihina Ville": [-19.7, 44.55],
       "Ankirijibe": [-19.65, 44.6],
       "Bemanonga": [-19.75, 44.5],
-      "Masoarivo": [-19.8, 44.58],
-      
-      // Communes de Mahabo
-      "Mahabo Ville": [-19.85, 44.65],
-      "Beroboka": [-19.9, 44.6],
-      "Betsipolitra": [-19.88, 44.7],
-      
-      // Communes de Morondava
-      "Morondava Ville": [-20.28, 44.28],
-      "Belo sur Mer": [-20.25, 44.25],
-      "Nosy Kely": [-20.3, 44.3],
-      
-      // Communes de Miandrivazo
-      "Miandrivazo Ville": [-19.52, 45.45],
-      "Ankavandra": [-18.85, 45.35],
-      "Antanimbary": [-19.6, 45.5],
-      "Mandabe": [-19.45, 45.4],
-      
-      // Communes de Manja
-      "Manja Ville": [-21.43, 44.32],
-      "Ambalanjanakomby": [-21.5, 44.35],
-      "Ankotrofotsy": [-21.4, 44.4],
-      "Antanimena": [-21.45, 44.3]
+      "Masoarivo": [-19.8, 44.58]
     };
     
     if (communeCoords[communeName]) {
@@ -1551,130 +1591,14 @@ function showFokontanyPanel(regionId, districtName, communeName) {
   function focusOnFokontany(regionId, districtName, communeName, fokontanyName) {
     // Centrer sur le fokontany
     const fokontanyCoords = {
-      // Fokontany de Belo sur Tsiribihina Ville
       "Ambalakida": [-19.72, 44.56],
       "Ankilibe": [-19.71, 44.54],
       "Tsaramandroso": [-19.69, 44.57],
-      "Anosimena": [-19.7, 44.53],
-      
-      // Fokontany d'Ankirijibe
-      "Ankirijibe Centre": [-19.65, 44.6],
-      "Ambohimena": [-19.64, 44.59],
-      "Andranomavo": [-19.66, 44.61],
-      "Ankiliabo": [-19.63, 44.58],
-      
-      // Fokontany de Bemanonga
-      "Bemanonga Centre": [-19.75, 44.5],
-      "Andranomena": [-19.74, 44.49],
-      "Ankiliabo": [-19.76, 44.51],
-      "Ankondro": [-19.77, 44.52],
-      
-      // Fokontany de Masoarivo
-      "Masoarivo Centre": [-19.8, 44.58],
-      "Andranomena": [-19.79, 44.57],
-      "Ankiliabo": [-19.81, 44.59],
-      "Ankondro": [-19.82, 44.6],
-      
-      // Fokontany de Mahabo Ville
-      "Mahabo Centre": [-19.85, 44.65],
-      "Andranomena": [-19.84, 44.64],
-      "Ankiliabo": [-19.86, 44.66],
-      "Ankondro": [-19.87, 44.67],
-      
-      // Fokontany de Beroboka
-      "Beroboka Centre": [-19.9, 44.6],
-      "Andranomena": [-19.89, 44.59],
-      "Ankiliabo": [-19.91, 44.61],
-      "Ankondro": [-19.92, 44.62],
-      
-      // Fokontany de Morondava Ville
-      "Morondava Centre": [-20.28, 44.28],
-      "Ambalahonko": [-20.27, 44.27],
-      "Amborovy": [-20.29, 44.29],
-      "Ankilibe": [-20.26, 44.26],
-      
-      // Fokontany de Miandrivazo Ville
-      "Miandrivazo Centre": [-19.52, 45.45],
-      "Andranomena": [-19.51, 45.44],
-      "Ankiliabo": [-19.53, 45.46],
-      "Ankondro": [-19.54, 45.47]
+      "Anosimena": [-19.7, 44.53]
     };
     
     if (fokontanyCoords[fokontanyName]) {
       map.setView(fokontanyCoords[fokontanyName], 14);
-    }
-  }
-
-  function showLocationDetails(locationName) {
-    // Vérifier si c'est une région
-    for (const regionId in regionsData) {
-      if (regionsData[regionId].name === locationName) {
-        currentRegion = regionId;
-        updateRegionInfo(regionId);
-        showRegionPanel();
-        highlightRegionOnMap(regionId);
-        return;
-      }
-    }
-    
-    // Vérifier si c'est un district
-    for (const regionId in regionsData) {
-      const region = regionsData[regionId];
-      if (region.districts) {
-        const district = region.districts.find(d => d.name === locationName);
-        if (district) {
-          currentRegion = regionId;
-          currentDistrict = locationName;
-          showDistrictsPanel(regionId);
-          focusOnDistrict(regionId, locationName);
-          return;
-        }
-      }
-    }
-    
-    // Vérifier si c'est une commune
-    for (const regionId in regionsData) {
-      const region = regionsData[regionId];
-      if (region.districts) {
-        for (const district of region.districts) {
-          if (district.communes) {
-            const commune = district.communes.find(c => c.name === locationName);
-            if (commune) {
-              currentRegion = regionId;
-              currentDistrict = district.name;
-              currentCommune = locationName;
-              showCommunesPanel(regionId, district.name);
-              focusOnCommune(regionId, district.name, locationName);
-              return;
-            }
-          }
-        }
-      }
-    }
-    
-    // Vérifier si c'est un fokontany
-    for (const regionId in regionsData) {
-      const region = regionsData[regionId];
-      if (region.districts) {
-        for (const district of region.districts) {
-          if (district.communes) {
-            for (const commune of district.communes) {
-              if (commune.fokontany) {
-                const fokontany = commune.fokontany.find(f => f.name === locationName);
-                if (fokontany) {
-                  currentRegion = regionId;
-                  currentDistrict = district.name;
-                  currentCommune = commune.name;
-                  currentFokontany = locationName;
-                  showFokontanyPanel(regionId, district.name, commune.name);
-                  focusOnFokontany(regionId, district.name, commune.name, locationName);
-                  return;
-                }
-              }
-            }
-          }
-        }
-      }
     }
   }
 </script>
